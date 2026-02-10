@@ -41,6 +41,7 @@ The application is built using a clean MVC architecture and JDBC for database in
 ## 🗂️ Project Structure
 
 src/com/revplay
+
 ├── main → Application entry point
 ├── controller → Handles user interactions
 ├── service → Business logic
